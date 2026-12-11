@@ -1,0 +1,32 @@
+# Publishes a release with the app file held on the dist branch.
+# Runs by itself when the dist branch is updated (version from its VERSION file),
+# or from the Actions tab with a version such as 1.0.1.
+name: Release
+on:
+  push:
+    branches: [dist]
+  workflow_dispatch:
+    inputs:
+      version:
+        description: Version to release, such as 1.0.1
+        required: true
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: dist
+      - name: Check the file
+        run: sha256sum -c SHA256SUMS
+      - name: Publish the release
+        run: |
+          v="${{ inputs.version }}"
+          [ -n "$v" ] || v="$(cat VERSION)"
+          if gh release view "v$v" >/dev/null 2>&1; then echo "v$v is already released"; exit 0; fi
+          gh release create "v$v" BabyMonitorTV.apk --target main --title "Baby Monitor TV $v" --notes-file NOTES.md
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
