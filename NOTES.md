@@ -1,9 +1,7 @@
-Baby Monitor TV 1.0.0: the first release.
+Baby Monitor TV 1.0.1: fixes and a smoother look.
 
-- Use an old phone as the baby camera and watch on your Android TV, or on a parent's phone.
-- Made for the TV remote: OK for sound, hold OK for the menu, arrows to switch camera and zoom.
-- Crying, noise and movement alerts, with a corner window that pops up over other apps.
-- Lost-camera alarm, camera battery and heat warnings, up to 4 cameras.
-- Shh shh, white noise, lullabies and your own messages, with a sleep timer. Talk live from a parent's phone.
-- 30-second clips at each alert and a night timeline.
-- Home Wi-Fi only, encrypted. No account, no cloud, no adverts, no tracking.
+- Talk from a phone: if its microphone won't start, the camera is told straight away, so crying and noise alerts are never turned down by mistake.
+- Pairing another TV or phone while the camera is on no longer tells the other TVs it was switched off.
+- Saving the cot area with a long press of OK no longer turns the sound off too. The editor resets the zoom first and clears the chips out of the way.
+- Choosing a PIN asks for it twice. Clips that can't play close with a message.
+- Smoother everywhere: camera switches cross-fade, zoom glides, menus slide in, alerts drop in with a soft glow, a calm starry welcome screen and rippling rings while a camera is being found.
