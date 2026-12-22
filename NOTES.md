@@ -1,6 +1,11 @@
-Baby Monitor TV 1.0.2: more fixes and polish.
+Baby Monitor TV 1.0.3
 
-- Pairing scanner: tries again if the camera is still busy, instead of failing. After pairing, the camera restarts once.
-- Parent's phone: turning it on its side lays the camera grid out again.
-- Corner window shows just the picture. A clip that can't be saved no longer drops the live picture.
-- New scanner with a sweeping line and a green flash, a pop-in pairing code with "waiting" ripples, a night timeline that rises into place, an alert window that slides in from the corner, and a pulsing green light on the camera phone while it's on.
+- The TV and parent's phone now warn you if the camera phone's microphone goes silent or its picture stops. The camera phone tries to put it right by itself.
+- A parent's phone keeps watching with its screen off, and its alerts use the alarm volume. A new setting lets them sound even when the phone is on silent.
+- If the camera phone restarts or runs flat overnight, the TV sounds the lost camera alarm.
+- Movement alerts now work while a soothing sound is playing.
+- Removing a TV or phone cuts it off straight away.
+- The camera phone's black screen always goes when the camera stops, and says so if the camera couldn't start.
+- The night timeline counts quiet time only while the camera was on. The TV keeps watching when you press Home, and updates wait until nobody is watching.
+
+Installs over the earlier version and keeps everything.
