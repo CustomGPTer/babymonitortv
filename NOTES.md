@@ -1,8 +1,6 @@
-Baby Monitor TV 1.0.4: the app now tells you when an update is ready.
+Baby Monitor TV 1.0.5: looks for updates every time it is opened, and every hour while it is left open.
 
-- When a new version is out on torusapps.com, a box comes up by itself on the TV with Update now and Later.
-- Update now downloads the new version from torusapps.com, checks it is genuine and installs it. Your cameras and settings stay.
-- Later asks again the next time the app is opened. The box never covers an alarm, and it never updates while a phone is being the camera.
-- With automatic updates on, the app now looks for updates each time it is opened (at most once an hour).
+- Baby Monitor TV looks for a new version every time it is opened, instead of at most once an hour.
+- While it is left open on its home screen it looks again every hour, so the update box comes up without having to reopen the app. It still never covers an alarm.
 
 Installs over the earlier version and keeps everything.
